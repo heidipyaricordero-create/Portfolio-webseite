@@ -20,6 +20,13 @@
 ### Open Questions
 - None
 
+### Session 2 — December 22, 2026
+- IHK-Zertifikat `Heidi Cordero - IT Projektmanagerin IHK.pdf` in Root und `documents/` gespeichert
+- Titel `IHK Projektmanagerin (IT-Projektmanagerin IHK)` und Zertifikat in `index.html`, `html/index.html`, `resume-en.html`, `html/CV Heidi Cordero.html` und `lebenslauf.html` ergänzt
+- Skill-Kategorie `Project Management & AI` in `index.html` und `html/index.html` hinzugefügt
+- Frühere Korrekturen geprüft: Wohnort Hamburg, `Holomed-Resonance`, `Praxis Dr. med. Renata Asmussen-Kaiser, Kiel` und `Oswald-Lenck, Kiel` sind bereits korrekt in beiden `index.html`-Dateien enthalten
+- PRD `002-ihk-projektmanagerin-certificate.md` angelegt
+
 ### Next Steps
 - Verify the site still renders correctly after path changes
 - Consider adding more projects or testimonials

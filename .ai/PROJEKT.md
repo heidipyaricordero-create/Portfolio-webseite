@@ -37,6 +37,6 @@ Portfolio-webseite/
 ### Person
 - **Name:** Heidi Pyari Cordero
 - **Location:** Hamburg, Germany
-- **Roles:** Online-Marketer & Manager, QA Engineer (in training)
+- **Roles:** IHK Projektmanagerin (IT-Projektmanagerin IHK), Online-Marketer & Manager, QA Engineer
 - **Languages:** German (native), English (C1)
 - **Contact:** heidi.pyari.cordero@gmail.com
